@@ -1,5 +1,5 @@
 {
-  "model_terpilih": "E0",
+  "model_terpilih": "E1",
   "num_features": 63,
   "num_landmarks": 21,
   "normalization": "translasi_ke_wrist_0_dan_skala_jarak_xy_maksimum",
