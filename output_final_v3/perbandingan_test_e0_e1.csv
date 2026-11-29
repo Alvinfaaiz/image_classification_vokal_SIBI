@@ -1,0 +1,3 @@
+model,n_test_total,n_terdeteksi,n_gagal_deteksi,coverage,akurasi_terdeteksi,macro_f1_terdeteksi,loss_terdeteksi,salah_klasifikasi,benar_total,akurasi_end_to_end
+E0,1027,1024,3,0.997078870496592,1.0,1.0,0.0001954278559423983,0,1024,0.997078870496592
+E1,1027,1024,3,0.997078870496592,1.0,1.0,1.0900546385528287e-06,0,1024,0.997078870496592

@@ -1,0 +1,3 @@
+model,val_macro_f1,val_accuracy,val_loss,epoch_terbaik
+E0,1.0,1.0,2.3161224817158654e-05,80
+E1,1.0,1.0,5.15905433928765e-08,80
